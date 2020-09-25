@@ -8,6 +8,11 @@
 ]
 ```
 
+Пример:
+```
+SELECT count(*) as data,`district_id` as `key` FROM `r04_companies` WHERE `district_id` IS NOT NULL GROUP BY `district_id`
+```
+
 [Документация](https://reaviz.io/?path=/docs/docs-chart-types-bar-chart--page)
 
 ### Что должны возвращать SQL запросы для параметров фильтрации?
@@ -16,4 +21,8 @@
 [
   {label: "Лейбл", value: 1}
 ]
+```
+Пример:
+```
+SELECT `id` as `value`, `view` as `label` FROM `r04_kinds`
 ```
