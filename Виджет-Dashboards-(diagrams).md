@@ -1,3 +1,15 @@
+### Расположение виджета Dashboards
+`resources/modules/editor/src/js/components/altrp-dashboards`
+
+### Расположение компонентов диаграм:
+`resources/modules/admin/src/components/dashboard/`
+
+### Бекенд
+`app/Http/Controllers/DashboardsController.php`
+
+### Стили
+`resources/modules/editor/src/sass/_altrp-dashboards.scss`
+
 ### Что должны возвращать SQL запросы для диаграм?
 Массив объектов вида:
 
